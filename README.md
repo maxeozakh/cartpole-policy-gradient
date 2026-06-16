@@ -1,5 +1,7 @@
 # CartPole Policy Gradient
 
+ideas from one smol [blog post](https://karpathy.github.io/2016/05/31/rl/)
+
 Tiny REINFORCE agent for `CartPole-v1`.
 
 ![CartPole rollout](cartpole.gif)
